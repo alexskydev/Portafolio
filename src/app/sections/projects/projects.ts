@@ -16,7 +16,7 @@ export class Projects {
   protected readonly lang = inject(LanguageService);
   private readonly portfolio = inject(PortfolioService);
   protected readonly projects = this.portfolio.projects;
-  protected readonly githubUrl = this.portfolio.socialUrl('github') ?? '';
+  protected readonly githubUrl = 'https://github.com/alexskydev?tab=repositories';
   protected readonly activeFilter = signal(ALL_FILTER);
 
   protected readonly filters = computed(() => {
