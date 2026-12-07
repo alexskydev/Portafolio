@@ -1,0 +1,7 @@
+<div class="section-heading">
+  <h2><span class="prefix">{{ prefix() }}</span> {{ lang.t(titleKey()) }}</h2>
+  <span class="section-accent" aria-hidden="true"></span>
+  @if (subtitleKey(); as subtitle) {
+    <p>{{ lang.t(subtitle) }}</p>
+  }
+</div>

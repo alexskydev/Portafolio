@@ -1,0 +1,40 @@
+<header class="top-nav nav-enter">
+  <div class="top-nav-inner">
+    <button type="button" class="brand" (click)="navigate('home')">
+      <span class="brand-bolt" aria-hidden="true"><app-icon name="bolt" [size]="30" /></span>
+      <span class="brand-code">&lt;<span class="brand-a">A</span><span class="brand-rest">lex Narváez</span> /&gt;</span>
+    </button>
+
+    <button class="mobile-toggle" type="button" (click)="toggleMobile()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    @if (mobileOpen()) {
+      <div class="nav-overlay" (click)="toggleMobile()"></div>
+    }
+
+    <nav class="nav-menu" [class.open]="mobileOpen()">
+      <ul class="nav-list">
+        @for (item of menuItems; track item.id) {
+          <li>
+            <button
+              type="button"
+              class="nav-link"
+              [class.active]="scrollSpy.activeSection() === item.id"
+              (click)="navigate(item.id)"
+            >
+              {{ lang.t(item.labelKey) }}
+            </button>
+          </li>
+        }
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button type="button" class="lang-btn" (click)="lang.toggle()" [attr.aria-label]="lang.t('lang_switch')">
+        {{ lang.otherLangLabel() }}
+      </button>
+      <a class="nav-cv" [href]="cvUrl" target="_blank" rel="noopener">{{ lang.t('hero_download_cv') }}</a>
+    </div>
+  </div>
+</header>

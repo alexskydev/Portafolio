@@ -1,0 +1,25 @@
+<nav class="section-dots" [attr.aria-label]="lang.t('section_nav')">
+  @for (item of navItems; track item.id) {
+    <button
+      type="button"
+      class="section-dot"
+      [class.active]="scrollSpy.activeSection() === item.id"
+      [attr.aria-label]="lang.t(item.labelKey)"
+      [attr.aria-current]="scrollSpy.activeSection() === item.id ? 'true' : null"
+      (click)="navigate(item.id)"
+    >
+      <span class="section-dot-mark"></span>
+      <span class="section-dot-label">{{ lang.t(item.labelKey) }}</span>
+    </button>
+  }
+</nav>
+
+<button
+  type="button"
+  class="back-to-top"
+  [class.visible]="scrollSpy.showBackToTop()"
+  [attr.aria-label]="lang.t('scroll_top')"
+  (click)="scrollTop()"
+>
+  <app-icon name="arrow-up" [size]="20" />
+</button>

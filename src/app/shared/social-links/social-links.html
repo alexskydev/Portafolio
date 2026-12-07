@@ -1,0 +1,14 @@
+<div class="social-icons" [class]="'social-icons-' + size()">
+  @for (link of links(); track link.url) {
+    <a
+      class="social-icon-btn"
+      [href]="link.url"
+      target="_blank"
+      rel="noopener noreferrer"
+      [attr.aria-label]="link.name"
+      [title]="link.name"
+    >
+      <app-icon [name]="link.icon" [size]="iconSize()" />
+    </a>
+  }
+</div>

@@ -1,0 +1,26 @@
+<section id="testimonials" class="testimonials section">
+  <div appReveal>
+    <app-section-heading titleKey="testimonial_title" subtitleKey="testimonial_subtitle" />
+  </div>
+
+  <div class="testimonials-grid">
+    @for (item of testimonials; track item.author; let i = $index) {
+      <blockquote class="testimonial-card hover-card" appReveal [appRevealDelay]="i * 100">
+        <p class="testimonial-quote">{{ lang.t(item.quoteKey) }}</p>
+        <footer class="testimonial-author">
+          <span class="author-avatar">{{ item.initials }}</span>
+          <div>
+            <strong>
+              {{ item.author }}
+              @if (item.company) {
+                <span class="author-dash">-</span>
+                <span class="author-company">{{ item.company }}</span>
+              }
+            </strong>
+            <span>{{ lang.t(item.roleKey) }}</span>
+          </div>
+        </footer>
+      </blockquote>
+    }
+  </div>
+</section>

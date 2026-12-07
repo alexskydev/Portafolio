@@ -1,0 +1,15 @@
+<section id="blog" class="blog section">
+  <div appReveal>
+    <app-section-heading titleKey="blog_title" subtitleKey="blog_subtitle" />
+  </div>
+
+  <article class="blog-card hover-card" appReveal [appRevealDelay]="100">
+    <div class="blog-meta">
+      <span class="blog-tag">Angular • .NET</span>
+      <span class="blog-date">2026</span>
+    </div>
+    <h3>{{ lang.t('blog_article_title') }}</h3>
+    <p>{{ lang.t('blog_article_excerpt') }}</p>
+    <p class="blog-soon">{{ lang.t('blog_soon') }}</p>
+  </article>
+</section>

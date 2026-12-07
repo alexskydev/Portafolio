@@ -1,0 +1,17 @@
+<section id="why-hire" class="why-hire section">
+  <div appReveal>
+    <app-section-heading titleKey="why_title" subtitleKey="why_subtitle" />
+  </div>
+
+  <div class="why-grid">
+    @for (item of items; track item.titleKey; let i = $index) {
+      <article class="why-card hover-card" appReveal [appRevealDelay]="i * 90">
+        <span class="card-icon"><app-icon [name]="item.icon" [size]="22" /></span>
+        <div>
+          <h3>{{ lang.t(item.titleKey) }}</h3>
+          <p>{{ lang.t(item.descriptionKey) }}</p>
+        </div>
+      </article>
+    }
+  </div>
+</section>

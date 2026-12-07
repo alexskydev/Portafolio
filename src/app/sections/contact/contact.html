@@ -1,0 +1,46 @@
+<section id="contact" class="contact section">
+  <div appReveal>
+    <app-section-heading titleKey="contact_title" subtitleKey="contact_subtitle" />
+  </div>
+
+  <div class="contact-layout">
+    <div class="contact-info" appReveal [appRevealDelay]="100">
+      <h3>{{ lang.t('contact_lets_talk') }}</h3>
+      <p>{{ lang.t('contact_description') }}</p>
+    </div>
+
+    <div class="contact-rows" appReveal [appRevealDelay]="150">
+      <a class="contact-row" [href]="contact.emailLink()">
+        <span class="contact-row-icon"><app-icon name="email" [size]="20" /></span>
+        <span class="contact-row-name">{{ lang.t('contact_email') }}</span>
+      </a>
+      <a class="contact-row" [href]="contact.whatsappLink()" target="_blank" rel="noopener">
+        <span class="contact-row-icon whatsapp"><app-icon name="whatsapp" [size]="20" /></span>
+        <span class="contact-row-name">{{ lang.t('contact_whatsapp') }}</span>
+      </a>
+      @for (link of contact.socialLinks; track link.url) {
+        <a class="contact-row" [href]="link.url" target="_blank" rel="noopener noreferrer">
+          <span class="contact-row-icon {{ link.icon }}"><app-icon [name]="link.icon" [size]="20" /></span>
+          <span class="contact-row-name">{{ link.name }}</span>
+        </a>
+      }
+    </div>
+
+    <form class="contact-form" appReveal [appRevealDelay]="200" (submit)="onSubmit($event)">
+      <h3>{{ lang.t('contact_send') }}</h3>
+      <label>
+        <input type="text" name="name" required [placeholder]="lang.t('contact_form_placeholder_name')" />
+      </label>
+      <label>
+        <input type="email" name="email" required [placeholder]="lang.t('contact_form_placeholder_email')" />
+      </label>
+      <label>
+        <textarea name="message" rows="4" required [placeholder]="lang.t('contact_form_placeholder_message')"></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary btn-sm contact-submit">
+        <app-icon name="send" [size]="16" />
+        {{ lang.t('contact_send') }}
+      </button>
+    </form>
+  </div>
+</section>

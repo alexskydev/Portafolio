@@ -1,0 +1,59 @@
+<section id="about" class="about section">
+  <div appReveal>
+    <app-section-heading titleKey="about_title" subtitleKey="about_subtitle" />
+  </div>
+
+  <div class="about-stats">
+    @for (stat of stats; track stat.labelKey; let i = $index) {
+      <div class="about-stat hover-card" appReveal [appRevealDelay]="i * 70">
+        <span class="stat-value">{{ statValue(stat) }}</span>
+        <span class="stat-label">{{ lang.t(stat.labelKey) }}</span>
+        <span class="stat-detail">{{ lang.t(stat.detailKey) }}</span>
+      </div>
+    }
+  </div>
+
+  <div class="about-layout">
+    <div class="about-paragraphs">
+      @for (paragraph of paragraphs; track $index; let i = $index) {
+        <p class="about-card" appReveal [appRevealDelay]="80 + i * 60">{{ lang.localize(paragraph) }}</p>
+      }
+    </div>
+
+    <aside class="timeline-card" appReveal [appRevealDelay]="160">
+      <h3><span class="skill-dot" aria-hidden="true"></span>{{ lang.t('about_timeline') }}</h3>
+      <div class="timeline-list">
+        @for (item of timeline; track item.year) {
+          <div class="timeline-item" [style.--dot]="item.color">
+            <span class="timeline-year">{{ item.year }}</span>
+            <h4>{{ lang.t(item.titleKey) }}</h4>
+            <p>{{ lang.t(item.descriptionKey) }}</p>
+          </div>
+        }
+      </div>
+    </aside>
+  </div>
+
+  <div class="about-bottom">
+    <article class="about-panel" appReveal [appRevealDelay]="220">
+      <h3>{{ lang.t('about_methodology') }}</h3>
+      <div class="method-list">
+        @for (item of methodology; track item.titleKey) {
+          <div class="method-item">
+            <h4><span class="skill-dot" aria-hidden="true"></span>{{ lang.t(item.titleKey) }}</h4>
+            <p>{{ lang.t(item.descriptionKey) }}</p>
+          </div>
+        }
+      </div>
+    </article>
+
+    <article class="about-panel" appReveal [appRevealDelay]="280">
+      <h3>{{ lang.t('about_interests') }}</h3>
+      <div class="tag-list interest-pills">
+        @for (interest of interests; track interest) {
+          <span class="interest-pill">{{ interest }}</span>
+        }
+      </div>
+    </article>
+  </div>
+</section>

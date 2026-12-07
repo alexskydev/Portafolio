@@ -1,0 +1,66 @@
+@if (open()) {
+  <div class="cert-modal-backdrop" (click)="close()">
+    <div
+      class="cert-modal"
+      role="dialog"
+      aria-modal="true"
+      [attr.aria-label]="selected() ?? lang.t('hero_certifications')"
+      (click)="$event.stopPropagation()"
+    >
+      <header class="cert-modal-header">
+        <div class="cert-modal-title">
+          @if (selected()) {
+            <button type="button" class="cert-modal-back" (click)="back()">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 6 9 12l6 6" />
+              </svg>
+              {{ lang.t('cert_back') }}
+            </button>
+          }
+          <h2>{{ selected() ?? lang.t('hero_certifications') }}</h2>
+        </div>
+        <button type="button" class="cert-modal-close" (click)="close()" [attr.aria-label]="lang.t('cert_close')">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </header>
+
+      <div class="cert-modal-list">
+        @if (selected()) {
+          @for (item of selectedCourses(); track item.certificateUrl) {
+            <a class="cert-modal-item" [href]="item.certificateUrl" target="_blank" rel="noopener">
+              <span class="cert-thumb" aria-hidden="true">
+                @if (isImage(item.certificateUrl)) {
+                  <img [src]="item.certificateUrl" alt="" />
+                } @else {
+                  <span class="cert-thumb-page"></span>
+                  <canvas [appPdfThumb]="item.certificateUrl"></canvas>
+                }
+              </span>
+              <span class="cert-copy">
+                <strong>{{ lang.localize(item.title) }}</strong>
+                <span class="cert-institution">{{ item.institution }}</span>
+                <span class="cert-open">{{ lang.t('cert_view_full') }}</span>
+              </span>
+            </a>
+          }
+        } @else {
+          <div class="cert-institutions">
+            @for (group of institutions(); track group.name) {
+              <button type="button" class="cert-institution-card" (click)="openInstitution(group.name)">
+                <span>
+                  <strong>{{ group.name }}</strong>
+                  <span>{{ countLabel(group.count) }}</span>
+                </span>
+                <svg class="cert-institution-arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6" />
+                </svg>
+              </button>
+            }
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+}

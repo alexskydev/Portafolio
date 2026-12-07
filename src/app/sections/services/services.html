@@ -1,0 +1,24 @@
+<section id="services" class="services section">
+  <div appReveal>
+    <app-section-heading titleKey="services_title" subtitleKey="services_subtitle" />
+  </div>
+
+  <div class="services-grid">
+    @for (service of services; track service.titleKey; let i = $index) {
+      <article class="service-card hover-card" appReveal [appRevealDelay]="i * 90">
+        <span class="card-icon"><app-icon [name]="service.icon" [size]="22" /></span>
+        <div>
+          <h3>{{ lang.t(service.titleKey) }}</h3>
+          <p>{{ lang.t(service.descriptionKey) }}</p>
+        </div>
+      </article>
+    }
+  </div>
+
+  <div class="services-cta-wrap" appReveal [appRevealDelay]="120">
+    <button type="button" class="services-cta" (click)="goToContact()">
+      <span class="services-cta-dot" aria-hidden="true"></span>
+      {{ lang.t('services_cta') }}
+    </button>
+  </div>
+</section>

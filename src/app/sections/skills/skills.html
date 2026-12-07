@@ -1,0 +1,26 @@
+<section id="skills" class="skills section">
+  <div appReveal>
+    <app-section-heading titleKey="skills_title" subtitleKey="skills_subtitle" />
+  </div>
+
+  <div class="skill-categories">
+    @for (category of categories; track category.id; let i = $index) {
+      <article class="category-card hover-card" appReveal [appRevealDelay]="i * 90" [style.--skill-color]="category.color">
+        <h3>
+          <span class="skill-dot" aria-hidden="true"></span>
+          {{ lang.t(category.titleKey) }}
+        </h3>
+        <div class="skill-pills">
+          @for (skill of category.skills; track skill.name) {
+            <div class="skill-pill">
+              <span>{{ skill.name }}</span>
+              <span class="skill-track" aria-hidden="true">
+                <span class="skill-bar" [style.width.%]="skill.level"></span>
+              </span>
+            </div>
+          }
+        </div>
+      </article>
+    }
+  </div>
+</section>

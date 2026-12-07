@@ -1,0 +1,66 @@
+<section id="home" class="hero section">
+  <div class="hero-inner">
+    <div class="hero-avatar-wrap hero-enter hero-enter-1">
+      <span class="hero-avatar-glow" aria-hidden="true"></span>
+      <img class="hero-avatar" [src]="profile.photoUrl" [alt]="profile.name" />
+    </div>
+
+    <div class="hero-chips hero-enter hero-enter-2">
+      <span class="hero-badge">
+        <span class="status-dot" aria-hidden="true"></span>
+        {{ lang.t('hero_available') }}
+      </span>
+      <span class="hero-location">
+        <app-icon name="location" [size]="14" />
+        {{ lang.localize(profile.location) }}
+      </span>
+    </div>
+
+    <h1 class="hero-name hero-enter hero-enter-3">
+      <span class="name-first">{{ profile.firstName }}</span>
+      <span class="name-last">{{ profile.lastName }}</span>
+    </h1>
+
+    <p class="hero-role hero-enter hero-enter-4">&gt; {{ lang.localize(profile.role) }}</p>
+    <p class="hero-tagline hero-enter hero-enter-5">{{ lang.localize(profile.tagline) }}</p>
+
+    <div class="hero-actions hero-enter hero-enter-6">
+      <button type="button" class="btn btn-primary hero-btn" (click)="scrollToProjects()">
+        {{ lang.t('hero_view_projects') }}
+      </button>
+      <a class="btn btn-outline hero-btn" [href]="githubUrl" target="_blank" rel="noopener">
+        <app-icon name="github" [size]="20" />
+        GitHub
+      </a>
+      <a class="btn btn-outline hero-btn" [href]="linkedinUrl" target="_blank" rel="noopener">
+        <app-icon name="linkedin" [size]="20" />
+        LinkedIn
+      </a>
+      <button type="button" class="btn btn-primary hero-btn" (click)="certsOpen.set(true)">
+        <app-icon name="badge-check" [size]="20" />
+        {{ lang.t('hero_certifications') }}
+      </button>
+      <a class="btn btn-outline hero-btn" [href]="profile.cvUrl" target="_blank" rel="noopener">
+        <app-icon name="file-down" [size]="20" />
+        {{ lang.t('hero_download_cv') }}
+      </a>
+    </div>
+
+    <div class="hero-stack hero-enter hero-enter-7">
+      <span class="stack-label">{{ lang.t('hero_main_stack') }}</span>
+      <div class="stack-items">
+        @for (tech of profile.mainStack; track tech) {
+          <span class="stack-item">{{ tech }}</span>
+        }
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="hero-scroll-cue" (click)="scrollToProjects()" [attr.aria-label]="lang.t('hero_view_projects')">
+    <span class="hero-scroll-mouse" aria-hidden="true">
+      <span class="hero-scroll-dot"></span>
+    </span>
+  </button>
+
+  <app-certifications-dialog [open]="certsOpen()" (openChange)="certsOpen.set($event)" [courses]="courses" />
+</section>

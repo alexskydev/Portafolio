@@ -1,0 +1,23 @@
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="brand-bolt" aria-hidden="true"><app-icon name="bolt" [size]="26" /></span>
+      <div>
+        <p class="brand-code">&lt;<span class="brand-a">A</span><span class="brand-rest">lex Narváez</span> /&gt;</p>
+        <p class="footer-role">{{ lang.localize(profile.role) }} · {{ year }}</p>
+      </div>
+    </div>
+
+    <div class="footer-social">
+      <a [href]="githubUrl" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <app-icon name="github" [size]="18" />
+      </a>
+      <a [href]="linkedinUrl" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <app-icon name="linkedin" [size]="18" />
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-line" aria-hidden="true"></div>
+  <p class="footer-copy">&copy; {{ year }} Alexander Narváez · {{ lang.t('footer_motto') }}</p>
+</footer>

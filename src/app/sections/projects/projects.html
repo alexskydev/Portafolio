@@ -1,0 +1,78 @@
+<section id="projects" class="projects section">
+  <div appReveal>
+    <app-section-heading titleKey="projects_title" subtitleKey="projects_subtitle" />
+  </div>
+
+  <div class="filters" appReveal [appRevealDelay]="80">
+    @for (filter of filters(); track filter) {
+      <button type="button" class="filter-btn" [class.active]="activeFilter() === filter" (click)="setFilter(filter)">
+        {{ filterLabel(filter) }}
+      </button>
+    }
+  </div>
+
+  <div class="projects-list">
+    @for (project of filteredProjects(); track project.id; let i = $index) {
+      <article class="project-card project-featured hover-card" appReveal [appRevealDelay]="100 + i * 80">
+        <div class="project-inner">
+          <div class="project-badges">
+            @if (project.status) {
+              <span class="project-status" [class]="project.statusType">{{ lang.localize(project.status) }}</span>
+            }
+            @if (project.category) {
+              <span class="project-category">{{ lang.localize(project.category) }}</span>
+            }
+          </div>
+
+          <div class="project-featured-layout">
+            <div class="project-content">
+              <h3>{{ project.title }}</h3>
+              <p class="project-desc">{{ lang.localize(project.description) }}</p>
+
+              @if (project.problem && project.result) {
+                <div class="project-pr">
+                  <div class="pr-block">
+                    <h4>{{ lang.t('projects_problem') }}</h4>
+                    <p>{{ lang.localize(project.problem) }}</p>
+                  </div>
+                  <div class="pr-block">
+                    <h4>{{ lang.t('projects_result') }}</h4>
+                    <p>{{ lang.localize(project.result) }}</p>
+                  </div>
+                </div>
+              }
+
+              @if (project.features?.length) {
+                <ul class="project-features">
+                  @for (feature of project.features; track $index) {
+                    <li>▹ {{ lang.localize(feature) }}</li>
+                  }
+                </ul>
+              }
+
+              <div class="tag-list">
+                @for (tag of project.tags; track tag) {
+                  <span class="tag">{{ tag }}</span>
+                }
+              </div>
+
+              <div class="project-actions">
+                <a [href]="project.url" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  {{ lang.t('projects_view_demo') }}
+                </a>
+              </div>
+            </div>
+            <div class="project-image">
+              <img [src]="project.image" [alt]="project.title" />
+            </div>
+          </div>
+        </div>
+      </article>
+    }
+  </div>
+
+  <a [href]="githubUrl" target="_blank" rel="noopener noreferrer" class="github-link" appReveal [appRevealDelay]="120">
+    <app-icon name="github" [size]="18" />
+    {{ lang.t('projects_view_github') }} →
+  </a>
+</section>

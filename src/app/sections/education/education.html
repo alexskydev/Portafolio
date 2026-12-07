@@ -1,0 +1,49 @@
+<section id="education" class="education section">
+  <div appReveal>
+    <app-section-heading titleKey="education_title" subtitleKey="education_subtitle" />
+  </div>
+
+  <div class="education-list">
+    @for (item of education; track item.institution; let i = $index) {
+      <article class="education-card hover-card" appReveal [appRevealDelay]="i * 90">
+        <div class="education-top">
+          @if (item.badge) {
+            <span class="edu-badge">{{ lang.localize(item.badge) }}</span>
+          }
+          <span class="edu-period">{{ lang.localize(item.period) }}</span>
+        </div>
+        <h3>{{ lang.localize(item.title) }}</h3>
+        <p class="institution">{{ item.institution }}</p>
+        @if (item.summary) {
+          <p class="edu-summary">{{ lang.localize(item.summary) }}</p>
+        }
+        @if (item.highlights?.length) {
+          <ul class="education-highlights">
+            @for (highlight of item.highlights; track $index) {
+              <li><span class="edu-bullet" aria-hidden="true">▸</span>{{ lang.localize(highlight) }}</li>
+            }
+          </ul>
+        }
+        @if (item.certificateUrl) {
+          <a class="cert-link" [href]="item.certificateUrl" target="_blank" rel="noopener">
+            <app-icon name="download" [size]="16" />
+            {{ downloadCertLabel() }}
+          </a>
+        }
+      </article>
+    }
+
+    <article class="language-card hover-card" appReveal [appRevealDelay]="280">
+      <div class="language-head">
+        <span class="language-flag" aria-hidden="true">GB</span>
+        <strong>{{ lang.t('edu_lang_name') }}</strong>
+      </div>
+      <div class="language-meta">
+        <span>{{ lang.t('edu_lang_level_label') }}</span>
+        <span class="language-level">{{ lang.t('edu_lang_level') }}</span>
+      </div>
+      <div class="language-track" aria-hidden="true"><span class="language-bar"></span></div>
+      <p>{{ lang.t('edu_lang_detail') }}</p>
+    </article>
+  </div>
+</section>

@@ -1,0 +1,20 @@
+<section id="achievements" class="achievements section">
+  <div appReveal>
+    <app-section-heading titleKey="achievements_title" subtitleKey="achievements_subtitle" />
+  </div>
+
+  <div class="achievements-grid">
+    @for (item of achievements; track item.labelKey; let i = $index) {
+      <article class="achievement-card hover-card" appReveal [appRevealDelay]="i * 90">
+        <span class="achievement-icon">
+          <app-icon [name]="item.icon" [size]="22" />
+        </span>
+        <h3 class="achievement-headline">
+          <span class="achievement-value">{{ item.value }}</span>
+          <span class="achievement-label">{{ lang.t(item.labelKey) }}</span>
+        </h3>
+        <p class="achievement-desc">{{ lang.t(item.descriptionKey) }}</p>
+      </article>
+    }
+  </div>
+</section>
