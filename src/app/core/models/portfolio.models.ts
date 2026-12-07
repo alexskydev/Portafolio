@@ -52,6 +52,7 @@ export interface ProjectItem {
   description: LocalizedText;
   image: string;
   url: string;
+  repoUrl?: string;
   tags: string[];
   featured?: boolean;
   status?: LocalizedText;

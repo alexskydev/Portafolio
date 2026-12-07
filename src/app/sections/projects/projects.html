@@ -60,6 +60,11 @@
                 <a [href]="project.url" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                   {{ lang.t('projects_view_demo') }}
                 </a>
+                @if (project.repoUrl) {
+                  <a [href]="project.repoUrl" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                    {{ lang.t('projects_view_code') }}
+                  </a>
+                }
               </div>
             </div>
             <div class="project-image">
