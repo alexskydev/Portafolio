@@ -1,0 +1,255 @@
+@if (open()) {
+  <div class="cv-modal-backdrop" (click)="close()">
+    <div
+      class="cv-modal"
+      role="dialog"
+      aria-modal="true"
+      [attr.aria-label]="'CV - ' + profile.name"
+      (click)="$event.stopPropagation()"
+    >
+      <header class="cv-modal-header">
+        <h2>CV - {{ profile.name }}</h2>
+        <div class="cv-modal-actions">
+          <button type="button" class="cv-pdf-btn" (click)="downloadPdf()">
+            <app-icon name="file-down" [size]="16" />
+            PDF
+          </button>
+          <button type="button" class="cv-modal-close" (click)="close()" [attr.aria-label]="lang.t('cert_close')">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="cv-modal-body">
+        <article class="cv-page">
+          <header class="cv-hero">
+            <div class="cv-photo-wrap">
+              <img class="cv-photo" [src]="profile.photoUrl" [alt]="profile.name" />
+            </div>
+            <div class="cv-hero-copy">
+              <h1>{{ profile.name }}</h1>
+              <p class="cv-role">{{ roleShort }}</p>
+              <p class="cv-stack">{{ stackLine }}</p>
+              <div class="cv-contacts">
+                <a [href]="'mailto:' + profile.email">
+                  <app-icon name="mail" [size]="14" />
+                  {{ profile.email }}
+                </a>
+                <a [href]="phoneHref()" target="_blank" rel="noopener">
+                  <app-icon name="whatsapp" [size]="14" />
+                  {{ phoneDisplay() }}
+                </a>
+                @if (linkedinUrl) {
+                  <a [href]="linkedinUrl" target="_blank" rel="noopener">
+                    <app-icon name="linkedin" [size]="14" />
+                    {{ linkedinLabel() }}
+                  </a>
+                }
+                @if (githubUrl) {
+                  <a [href]="githubUrl" target="_blank" rel="noopener">
+                    <app-icon name="github" [size]="14" />
+                    {{ githubLabel() }}
+                  </a>
+                }
+                <span>
+                  <app-icon name="location" [size]="14" />
+                  {{ lang.localize(profile.location) }}
+                </span>
+                <a [href]="websiteUrl" target="_blank" rel="noopener">
+                  <app-icon name="globe" [size]="14" />
+                  {{ websiteLabel }}
+                </a>
+              </div>
+            </div>
+          </header>
+
+          <section class="cv-section">
+            <h2>{{ lang.t('cv_summary') }}</h2>
+            @for (paragraph of summary; track $index) {
+              <p>{{ lang.localize(paragraph) }}</p>
+            }
+            <p class="cv-available">{{ lang.localize(profile.availability) }}.</p>
+          </section>
+
+          <section class="cv-section">
+            <h2>{{ lang.t('cv_experience') }}</h2>
+            @for (job of experiences; track job.company) {
+              <div class="cv-job">
+                <div class="cv-job-head">
+                  <div class="cv-job-main">
+                    <h3>{{ lang.localize(job.role) }}</h3>
+                    <p class="cv-company">{{ lang.localize(job.meta) }}</p>
+                  </div>
+                  <div class="cv-job-aside">
+                    <span class="cv-period">{{ lang.localize(job.period) }}</span>
+                    @if (job.duration) {
+                      <span class="cv-duration">{{ lang.localize(job.duration) }}</span>
+                    }
+                  </div>
+                </div>
+                <p class="cv-job-summary">{{ lang.localize(job.summary) }}</p>
+
+                @for (group of job.groups; track group.title.es) {
+                  <h4 class="cv-group-title">{{ lang.localize(group.title) }}:</h4>
+                  <ul class="cv-bullets">
+                    @for (bullet of group.bullets; track $index) {
+                      <li>{{ lang.localize(bullet) }}</li>
+                    }
+                  </ul>
+                }
+
+                <div class="cv-chip-row">
+                  @for (tag of job.tags; track tag) {
+                    <span class="cv-chip">{{ tag }}</span>
+                  }
+                </div>
+              </div>
+            }
+          </section>
+
+          <section class="cv-section">
+            <h2>{{ lang.t('cv_skills') }}</h2>
+            <div class="cv-skills-grid">
+              @for (column of skillColumns; track $index) {
+                <div class="cv-skills-col">
+                  @for (group of column; track group.id) {
+                    <div class="cv-skill-block">
+                      <h3>{{ lang.localize(group.title) }}</h3>
+                      <div class="cv-skill-items">
+                        @for (item of group.items; track item.es) {
+                          <span>{{ lang.localize(item) }}</span>
+                        }
+                      </div>
+                    </div>
+                  }
+                </div>
+              }
+            </div>
+          </section>
+
+          <section class="cv-section">
+            <h2>{{ lang.t('cv_projects') }}</h2>
+            @for (project of projects; track project.title) {
+              <div class="cv-project">
+                <div class="cv-job-head">
+                  <div class="cv-job-main">
+                    <h3>{{ project.title }}</h3>
+                  </div>
+                  <div class="cv-job-aside">
+                    <span class="cv-company cv-project-role">{{ lang.localize(project.role) }}</span>
+                  </div>
+                </div>
+                <div class="cv-badge-row">
+                  @for (badge of project.badges; track $index) {
+                    <span class="cv-badge">{{ lang.localize(badge) }}</span>
+                  }
+                </div>
+                <p class="cv-project-desc">{{ lang.localize(project.description) }}</p>
+                <p class="cv-project-meta">
+                  <span class="cv-label">{{ lang.t('cv_problem') }}:</span>
+                  {{ lang.localize(project.problem) }}
+                </p>
+                <div class="cv-chip-row">
+                  @for (tag of project.tags; track tag) {
+                    <span class="cv-chip">{{ tag }}</span>
+                  }
+                </div>
+                <ul class="cv-bullets">
+                  @for (feature of project.features; track $index) {
+                    <li>{{ lang.localize(feature) }}</li>
+                  }
+                </ul>
+                <p class="cv-project-meta">
+                  <span class="cv-label">{{ lang.t('cv_result') }}:</span>
+                  {{ lang.localize(project.result) }}
+                </p>
+              </div>
+            }
+          </section>
+
+          <section class="cv-section">
+            <h2>{{ lang.t('cv_publications') }}</h2>
+            @for (item of publications; track item.title.es) {
+              <div class="cv-publication">
+                <div class="cv-job-head">
+                  <div class="cv-job-main">
+                    <h3>{{ lang.localize(item.title) }}</h3>
+                    <p class="cv-company">{{ lang.localize(item.source) }}</p>
+                  </div>
+                  <div class="cv-job-aside">
+                    <span class="cv-period">{{ lang.localize(item.date) }}</span>
+                  </div>
+                </div>
+                <p>{{ lang.localize(item.description) }}</p>
+                <div class="cv-chip-row">
+                  @for (tag of item.tags; track tag) {
+                    <span class="cv-chip">{{ tag }}</span>
+                  }
+                </div>
+              </div>
+            }
+          </section>
+
+          <div class="cv-split">
+            <section class="cv-section">
+              <h2>{{ lang.t('cv_education') }}</h2>
+              @for (item of education; track item.institution + item.title.es) {
+                <div class="cv-edu">
+                  <h3>{{ lang.localize(item.title) }}</h3>
+                  <p class="cv-company">{{ item.institution }}</p>
+                  <p class="cv-duration cv-edu-period">{{ lang.localize(item.period) }}</p>
+                  @if (item.status) {
+                    <span class="cv-status">{{ lang.localize(item.status) }}</span>
+                  }
+                  @if (item.bullets.length) {
+                    <ul class="cv-bullets">
+                      @for (bullet of item.bullets; track $index) {
+                        <li>{{ lang.localize(bullet) }}</li>
+                      }
+                    </ul>
+                  }
+                </div>
+              }
+            </section>
+
+            <div class="cv-split-side">
+              <section class="cv-section">
+                <h2>{{ lang.t('cv_languages') }}</h2>
+                <ul class="cv-languages">
+                  <li>
+                    <strong>{{ lang.t('cv_lang_es') }}</strong>: {{ lang.t('cv_lang_es_level') }}
+                  </li>
+                  <li>
+                    <strong>{{ lang.t('cv_lang_en') }}</strong>: {{ lang.t('cv_lang_en_level') }}
+                  </li>
+                </ul>
+              </section>
+
+              <section class="cv-section">
+                <h2>{{ lang.t('cv_certifications') }}</h2>
+                @for (cert of certifications; track cert.title.es) {
+                  <div class="cv-cert">
+                    <h4>{{ lang.localize(cert.title) }}</h4>
+                    <p class="cv-company">{{ cert.issuer }}</p>
+                    <p>{{ lang.localize(cert.description) }}</p>
+                  </div>
+                }
+              </section>
+
+              <section class="cv-section">
+                <h2>{{ lang.t('cv_interests') }}</h2>
+                <div class="cv-chip-row">
+                  @for (interest of interests; track interest) {
+                    <span class="cv-chip cv-chip-plain">{{ interest }}</span>
+                  }
+                </div>
+              </section>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+}

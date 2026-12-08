@@ -129,15 +129,18 @@
 }
 
 .nav-cv {
+  border: 0;
   padding: 0 0.85rem;
   background: linear-gradient(135deg, #e879f9, var(--accent) 42%, var(--accent-strong));
   color: #fff;
-  box-shadow: 0 6px 18px rgba(217, 70, 239, 0.32);
-  transition: box-shadow 0.2s ease;
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 32%, transparent);
+  cursor: pointer;
+  transition: box-shadow 0.2s ease, filter 0.2s ease;
 }
 
 .nav-cv:hover {
-  box-shadow: 0 10px 24px rgba(217, 70, 239, 0.48);
+  filter: brightness(1.05);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 48%, transparent);
 }
 
 .mobile-toggle {

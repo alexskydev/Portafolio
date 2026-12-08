@@ -34,7 +34,7 @@
       <button type="button" class="lang-btn" (click)="lang.toggle()" [attr.aria-label]="lang.t('lang_switch')">
         {{ lang.otherLangLabel() }}
       </button>
-      <a class="nav-cv" [href]="cvUrl" target="_blank" rel="noopener">{{ lang.t('hero_download_cv') }}</a>
+      <button type="button" class="nav-cv" (click)="openCv()">{{ lang.t('hero_download_cv') }}</button>
     </div>
   </div>
 </header>

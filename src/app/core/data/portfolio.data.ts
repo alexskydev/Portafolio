@@ -399,9 +399,22 @@ export const EDUCATION: EducationItem[] = [
       en: 'Training in software and mobile app development, focused on web applications, databases, and agile methodologies.',
     },
     highlights: [
-      { es: 'Formación en desarrollo de software moderno', en: 'Training in modern software development' },
-      { es: 'Aplicaciones móviles y web', en: 'Mobile and web applications' },
-      { es: 'Metodologías ágiles de desarrollo', en: 'Agile development methodologies' },
+      {
+        es: 'Programación web y móvil: lógica, POO, Frontend/Backend y construcción de apps',
+        en: 'Web and mobile programming: logic, OOP, Frontend/Backend, and app building',
+      },
+      {
+        es: 'Datos, nube y tendencias: bases relacionales/NoSQL, Cloud, IA e IoT',
+        en: 'Data, cloud, and trends: relational/NoSQL databases, Cloud, AI, and IoT',
+      },
+      {
+        es: 'Arquitectura, redes, seguridad y calidad de software con metodologías y proyectos',
+        en: 'Architecture, networking, security, and software quality with methodologies and projects',
+      },
+      {
+        es: 'Formación complementaria: inglés, empleabilidad, emprendimiento y práctica empresarial',
+        en: 'Complementary training: English, employability, entrepreneurship, and business practice',
+      },
     ],
   },
   {
@@ -410,20 +423,49 @@ export const EDUCATION: EducationItem[] = [
     period: '2005',
     badge: { es: 'Completado', en: 'Completed' },
     summary: {
-      es: 'Formación técnica en sistemas, programación y fundamentos de redes y hardware.',
-      en: 'Technical training in systems, programming, and the basics of networks and hardware.',
+      es: 'Formación para instalar, configurar, mantener y reparar equipos, sistemas operativos, redes y software, con fundamentos de software y soporte técnico a usuarios y empresas.',
+      en: 'Training to install, configure, maintain, and repair computers, operating systems, networks, and software, including software fundamentals and technical support for users and companies.',
     },
     certificateUrl: '/assets/files/certificados/certificados-y-cursos/diploma-ceinfos.pdf',
     highlights: [
-      { es: 'Fundamentos de programación y sistemas', en: 'Programming and systems fundamentals' },
-      { es: 'Redes y hardware básico', en: 'Basic networks and hardware' },
+      {
+        es: 'Hardware y mantenimiento: ensamble, diagnóstico de fallas y periféricos',
+        en: 'Hardware and maintenance: assembly, fault diagnosis, and peripherals',
+      },
+      {
+        es: 'Sistemas operativos, redes LAN/WLAN y soporte de conectividad',
+        en: 'Operating systems, LAN/WLAN networks, and connectivity support',
+      },
+      {
+        es: 'Fundamentos de software, seguridad básica y soporte a usuarios',
+        en: 'Software fundamentals, basic security, and user support',
+      },
     ],
   },
   {
     title: { es: 'Bachiller Académico', en: 'High School Diploma' },
     institution: 'Colegio Educar',
     period: '2003 - 2008',
+    badge: { es: 'Completado', en: 'Completed' },
+    summary: {
+      es: 'Formación general e integral en ciencias, artes y humanidades que prepara para ingresar a cualquier carrera de educación superior.',
+      en: 'Broad education in sciences, arts, and humanities that prepares for any higher-education career.',
+    },
     certificateUrl: '/assets/files/certificados/certificados-y-cursos/diploma-bachiller.pdf',
+    highlights: [
+      {
+        es: 'Áreas fundamentales: matemáticas, lenguaje, ciencias naturales y sociales',
+        en: 'Core areas: mathematics, language, natural and social sciences',
+      },
+      {
+        es: 'Tecnología e informática, formación artística, física y en valores',
+        en: 'Technology and computing, arts, physical education, and values',
+      },
+      {
+        es: 'Pensamiento crítico, orientación vocacional y competencias ciudadanas',
+        en: 'Critical thinking, vocational orientation, and civic competencies',
+      },
+    ],
   },
 ];
 

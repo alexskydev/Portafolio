@@ -16,6 +16,7 @@ import { Services } from '../../sections/services/services';
 import { Skills } from '../../sections/skills/skills';
 import { Testimonials } from '../../sections/testimonials/testimonials';
 import { WhyHire } from '../../sections/why-hire/why-hire';
+import { CvDialog } from '../../shared/cv-dialog/cv-dialog';
 
 @Component({
   selector: 'app-home',
@@ -35,6 +36,7 @@ import { WhyHire } from '../../sections/why-hire/why-hire';
     Services,
     Blog,
     Contact,
+    CvDialog,
   ],
   templateUrl: './home.html',
 })

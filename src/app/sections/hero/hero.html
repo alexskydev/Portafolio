@@ -40,10 +40,10 @@
         <app-icon name="badge-check" [size]="20" />
         {{ lang.t('hero_certifications') }}
       </button>
-      <a class="btn btn-outline hero-btn" [href]="profile.cvUrl" target="_blank" rel="noopener">
+      <button type="button" class="btn btn-outline hero-btn" (click)="openCv()">
         <app-icon name="file-down" [size]="20" />
         {{ lang.t('hero_download_cv') }}
-      </a>
+      </button>
     </div>
 
     <div class="hero-stack hero-enter hero-enter-7">
