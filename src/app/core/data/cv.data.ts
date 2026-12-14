@@ -762,7 +762,7 @@ export const CV_EDUCATION: CvEducationEntry[] = [
 
 export const CV_CERTIFICATIONS: CvCertification[] = [
   {
-    title: { es: 'Formación continua — 80+ certificaciones', en: 'Continuous learning — 80+ certificates' },
+    title: { es: 'Formación continua — 100+ certificaciones', en: 'Continuous learning — 100+ certificates' },
     issuer: 'Platzi · Udemy · SoloLearn · EDTeam · MitoCode · LinkedIn Learning · Intelligent Training',
     description: {
       es: 'Portafolio amplio de certificados técnicos. Catálogo completo disponible en el modal Certificaciones del sitio.',

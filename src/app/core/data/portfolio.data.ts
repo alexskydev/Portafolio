@@ -88,7 +88,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     icon: 'globe',
   },
   {
-    value: '80+',
+    value: '100+',
     labelKey: 'achievement_courses',
     descriptionKey: 'achievement_courses_desc',
     icon: 'book',
@@ -426,7 +426,7 @@ export const EDUCATION: EducationItem[] = [
       es: 'Formación para instalar, configurar, mantener y reparar equipos, sistemas operativos, redes y software, con fundamentos de software y soporte técnico a usuarios y empresas.',
       en: 'Training to install, configure, maintain, and repair computers, operating systems, networks, and software, including software fundamentals and technical support for users and companies.',
     },
-    certificateUrl: '/assets/files/certificados/certificados-y-cursos/diploma-ceinfos.pdf',
+    certificateUrl: '/assets/files/certificados/ceinfos/diploma-ceinfos.pdf',
     highlights: [
       {
         es: 'Hardware y mantenimiento: ensamble, diagnóstico de fallas y periféricos',
@@ -451,7 +451,7 @@ export const EDUCATION: EducationItem[] = [
       es: 'Formación general e integral en ciencias, artes y humanidades que prepara para ingresar a cualquier carrera de educación superior.',
       en: 'Broad education in sciences, arts, and humanities that prepares for any higher-education career.',
     },
-    certificateUrl: '/assets/files/certificados/certificados-y-cursos/diploma-bachiller.pdf',
+    certificateUrl: '/assets/files/certificados/bachiller/diploma-bachiller.pdf',
     highlights: [
       {
         es: 'Áreas fundamentales: matemáticas, lenguaje, ciencias naturales y sociales',

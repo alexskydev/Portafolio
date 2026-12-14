@@ -1,83 +1,707 @@
 [
-  { "title": { "es": "Internet y Estrategias de Diseño de Páginas Web", "en": "Internet and Web Design Strategies" }, "institution": "Politécnico Intercontinental", "institutionUrl": "https://www.politecnicointercontinental.com/", "certificateUrl": "/assets/files/certificados/certificados-y-cursos/intercontinental.pdf" },
-  { "title": { "es": "Programación en PHP", "en": "PHP Programming" }, "institution": "Politécnico de Colombia", "institutionUrl": "https://politecnicodecolombia.edu.co/", "certificateUrl": "/assets/files/certificados/certificados-y-cursos/programacion-en-php.pdf" },
-  { "title": { "es": "Análisis de Software", "en": "Software Analysis" }, "institution": "Politécnico Internacional", "institutionUrl": "https://www.politecnicointernacional.edu.co/", "certificateUrl": "/assets/files/certificados/politecnico-internacional/analisis-software.pdf" },
-  { "title": { "es": "Inglés", "en": "English" }, "institution": "Politécnico Internacional", "institutionUrl": "https://www.politecnicointernacional.edu.co/", "certificateUrl": "/assets/files/certificados/politecnico-internacional/ingles.pdf" },
-  { "title": "Marketing", "institution": "Politécnico Internacional", "institutionUrl": "https://www.politecnicointernacional.edu.co/", "certificateUrl": "/assets/files/certificados/politecnico-internacional/marketing.pdf" },
-  { "title": { "es": "Seguridad", "en": "Security" }, "institution": "Politécnico Internacional", "institutionUrl": "https://www.politecnicointernacional.edu.co/", "certificateUrl": "/assets/files/certificados/politecnico-internacional/seguridad.pdf" },
-  { "title": { "es": "Soluciones de Software", "en": "Software Solutions" }, "institution": "Politécnico Internacional", "institutionUrl": "https://www.politecnicointernacional.edu.co/", "certificateUrl": "/assets/files/certificados/politecnico-internacional/soluciones-software.pdf" },
-  { "title": "Angular", "institution": "Platzi", "institutionUrl": "https://platzi.com/", "certificateUrl": "/assets/files/certificados/platzi/diploma-angular.pdf" },
-  { "title": "API REST", "institution": "Platzi", "institutionUrl": "https://platzi.com/", "certificateUrl": "/assets/files/certificados/platzi/diploma-api-rest.pdf" },
-  { "title": "ASP.NET Core", "institution": "Platzi", "institutionUrl": "https://platzi.com/", "certificateUrl": "/assets/files/certificados/platzi/diploma-aspnet-core.pdf" },
-  { "title": { "es": "Bases de Datos", "en": "Databases" }, "institution": "Platzi", "institutionUrl": "https://platzi.com/", "certificateUrl": "/assets/files/certificados/platzi/diploma-bd.pdf" },
-  { "title": "C# & .NET", "institution": "Platzi", "institutionUrl": "https://platzi.com/", "certificateUrl": "/assets/files/certificados/platzi/diploma-c-sharp.pdf" },
-  { "title": { "es": "Fundamentos de C#", "en": "C# Fundamentals" }, "institution": "Platzi", "institutionUrl": "https://platzi.com/", "certificateUrl": "/assets/files/certificados/platzi/diploma-fundamentos-csharp-2018.pdf" },
-  { "title": "Git y GitHub", "institution": "Platzi", "institutionUrl": "https://platzi.com/", "certificateUrl": "/assets/files/certificados/platzi/diploma-git-github.pdf" },
-  { "title": { "es": "Desarrollo Web", "en": "Web Development" }, "institution": "Udemy", "institutionUrl": "https://www.udemy.com/", "certificateUrl": "/assets/files/Desarrollo-Web.pdf" },
-  { "title": "Angular", "institution": "Udemy", "institutionUrl": "https://www.udemy.com/", "certificateUrl": "/assets/files/certificados/udemy/angular.pdf" },
-  { "title": "API REST", "institution": "Udemy", "institutionUrl": "https://www.udemy.com/", "certificateUrl": "/assets/files/certificados/udemy/api-rest-full.pdf" },
-  { "title": { "es": "Arquitectura .NET", "en": ".NET Architecture" }, "institution": "Udemy", "institutionUrl": "https://www.udemy.com/", "certificateUrl": "/assets/files/certificados/udemy/arquitectura-net.pdf" },
-  { "title": "ASP.NET Core API REST", "institution": "Udemy", "institutionUrl": "https://www.udemy.com/", "certificateUrl": "/assets/files/certificados/udemy/asp-core-api-rest-full.pdf" },
-  { "title": "ASP.NET Core", "institution": "Udemy", "institutionUrl": "https://www.udemy.com/", "certificateUrl": "/assets/files/certificados/udemy/asp.net-core.pdf" },
-  { "title": "Entity Framework 6", "institution": "Udemy", "institutionUrl": "https://www.udemy.com/", "certificateUrl": "/assets/files/certificados/udemy/entityframework6.pdf" },
-  { "title": "JavaScript", "institution": "Udemy", "institutionUrl": "https://www.udemy.com/", "certificateUrl": "/assets/files/certificados/udemy/javascript.pdf" },
-  { "title": "Clean Architecture", "institution": "MitoCode", "institutionUrl": "https://mitocode.com/", "certificateUrl": "/assets/files/certificados/mitocode/clean-architecture.pdf" },
-  { "title": ".NET & Angular", "institution": "MitoCode", "institutionUrl": "https://mitocode.com/", "certificateUrl": "/assets/files/certificados/mitocode/net-angular.pdf" },
-  { "title": "Angular Material", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-angular-material.png" },
-  { "title": "Angular", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-angular.png" },
-  { "title": "API .NET", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-api-punto-net.png" },
-  { "title": "Blazor", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-blazor.png" },
-  { "title": "C# Coworking", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-csharp-coworking.png" },
-  { "title": "C#", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-csharp.png" },
-  { "title": "Entity Framework", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-entity-framework.png" },
-  { "title": "Laravel", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-laravel-2019.png" },
-  { "title": { "es": "Programación reactiva", "en": "Reactive programming" }, "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-programacion-reactiva.png" },
-  { "title": "Testing", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-testing.png" },
-  { "title": "TypeScript", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-typescript.png" },
-  { "title": "Unit Test", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificad-curso-unit-test.png" },
-  { "title": "ChatGPT para todos", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-chat-gpt-para-todos.png" },
-  { "title": "Claude Code", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-claude-code.png" },
-  { "title": "Claude Dev", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-claude-dev.png" },
-  { "title": "Claude para todos", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-claude-para-todos.png" },
-  { "title": "Codex", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-codex.png" },
-  { "title": "Cursor", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-cursor.png" },
-  { "title": "GitHub Copilot", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-github-copilot.png" },
-  { "title": "Markdown", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-markdown.png" },
-  { "title": "MCP", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-mcp.png" },
-  { "title": "NestJS", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-nest.png" },
-  { "title": "Node.js", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-nodejs.png" },
-  { "title": "OpenAI", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-openai.png" },
-  { "title": "SDD", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-sdd.png" },
-  { "title": "Skills y Rules", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-skills-rules.png" },
-  { "title": "TDD", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-tdd.png" },
-  { "title": "Vibe Coding", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-vibecoding.png" },
-  { "title": "WordPress", "institution": "EDteam", "institutionUrl": "https://ed.team/", "certificateUrl": "/assets/files/certificados/edteam/certificado-curso-wordpress.png" },
-  { "title": { "es": "Agentes de IA", "en": "AI Agents" }, "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/agentes-ia.pdf" },
-  { "title": "Angular + NestJS", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/angular-nestjs.pdf" },
-  { "title": "Angular", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/angular.pdf" },
-  { "title": "C#", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/csharp.pdf" },
-  { "title": "Claude", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/claude.pdf" },
-  { "title": "CSS", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/css.pdf" },
-  { "title": "HTML", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/html.pdf" },
-  { "title": { "es": "IA generativa", "en": "Generative AI" }, "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/ia-generativa.pdf" },
-  { "title": "Java", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/java.pdf" },
-  { "title": "JavaScript Intermediate", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/javascript-intermediate.pdf" },
-  { "title": "JavaScript", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/javascript.pdf" },
-  { "title": "jQuery", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/jquery.pdf" },
-  { "title": "LLMs", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/llms.pdf" },
-  { "title": "PHP", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/php.pdf" },
-  { "title": { "es": "Planificación con IA", "en": "Planning with AI" }, "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/planificacion-ia.pdf" },
-  { "title": "Prompt Engineering", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/promp-engineering.pdf" },
-  { "title": "React + Redux", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/react-redux.pdf" },
-  { "title": "SEO", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/seo.pdf" },
-  { "title": "SQL", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/sql.pdf" },
-  { "title": "Vibe Coding", "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/vibe-coding.pdf" },
-  { "title": { "es": "Desarrollo Web", "en": "Web Development" }, "institution": "Sololearn", "institutionUrl": "https://www.sololearn.com/", "certificateUrl": "/assets/files/certificados/sololearn/web-development.pdf" },
-  { "title": { "es": "Fundamentos esenciales de la programación", "en": "Programming Foundations" }, "institution": "LinkedIn Learning", "institutionUrl": "https://www.linkedin.com/learning/", "certificateUrl": "/assets/files/certificados/linkedin/certificadodefinalizacion-fundamentos-esenciales-de-la-programacion.pdf" },
-  { "title": "AWS Cloud Practitioner", "institution": "Intelligent Training", "certificateUrl": "/assets/files/certificados/intelligent-training/aws-cloud-practitioner.pdf" },
-  { "title": "AZ-900 Microsoft Azure Fundamentals", "institution": "Intelligent Training", "certificateUrl": "/assets/files/certificados/intelligent-training/az-900-microsoft-azure-fundamentals.pdf" },
-  { "title": "DP-900 Microsoft Azure Data Fundamentals", "institution": "Intelligent Training", "certificateUrl": "/assets/files/certificados/intelligent-training/dp-900-microsoft-azure-data-fundamentals.pdf" },
-  { "title": "Flyncer", "institution": "Intelligent Training", "certificateUrl": "/assets/files/certificados/intelligent-training/flyncer.pdf" },
-  { "title": "SC-900 Microsoft Security, Compliance and Identity Fundamentals", "institution": "Intelligent Training", "certificateUrl": "/assets/files/certificados/intelligent-training/sc-900-microsoft-security-compliance-and-identity-fundamentals.pdf" },
-  { "title": "Semillero", "institution": "Semillero", "certificateUrl": "/assets/files/certificados/certificados-y-cursos/semillero.pdf" }
+    {
+        "title":  "Inglés A1",
+        "institution":  "Busuu",
+        "institutionUrl":  "https://www.busuu.com/",
+        "certificateUrl":  "/assets/files/certificados/busuu/a1.pdf"
+    },
+    {
+        "title":  "Inglés A2",
+        "institution":  "Busuu",
+        "institutionUrl":  "https://www.busuu.com/",
+        "certificateUrl":  "/assets/files/certificados/busuu/a2.pdf"
+    },
+    {
+        "title":  "Inglés B1",
+        "institution":  "Busuu",
+        "institutionUrl":  "https://www.busuu.com/",
+        "certificateUrl":  "/assets/files/certificados/busuu/b1.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Técnico Laboral en Sistemas",
+                      "en":  "Technical Certificate in Systems"
+                  },
+        "institution":  "CEINFOS",
+        "certificateUrl":  "/assets/files/certificados/ceinfos/diploma-ceinfos.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Acta de grado — Bachiller Académico",
+                      "en":  "Graduation record — High School"
+                  },
+        "institution":  "Colegio Educar",
+        "certificateUrl":  "/assets/files/certificados/bachiller/acta-de-grado.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Bachiller Académico",
+                      "en":  "High School Diploma"
+                  },
+        "institution":  "Colegio Educar",
+        "certificateUrl":  "/assets/files/certificados/bachiller/diploma-bachiller.pdf"
+    },
+    {
+        "title":  "Semillero",
+        "institution":  "Doctus",
+        "certificateUrl":  "/assets/files/certificados/doctus/semillero.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Agentes de IA con EVE y Vercel",
+                      "en":  "AI Agents with EVE and Vercel"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-creacion-de-agentes-ia-con-eve-y-vercel.png"
+    },
+    {
+        "title":  "Agentes MCP con LangChain",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-agentes-mcp-con-langchain.png"
+    },
+    {
+        "title":  "Angular",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-angular.png"
+    },
+    {
+        "title":  "Angular Material",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-angular-material.png"
+    },
+    {
+        "title":  "API .NET",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-api-punto-net.png"
+    },
+    {
+        "title":  {
+                      "es":  "Apps de IA con Python y LangChain",
+                      "en":  "AI apps with Python and LangChain"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-crea-aplicaciones-ia-con-python-y-langchain.png"
+    },
+    {
+        "title":  {
+                      "es":  "Arquitectura de Software con IA",
+                      "en":  "Software Architecture with AI"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-arquitectura-de-software-con-ia.png"
+    },
+    {
+        "title":  "Blazor",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-blazor.png"
+    },
+    {
+        "title":  "C#",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-csharp.png"
+    },
+    {
+        "title":  "C# Coworking",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-csharp-coworking.png"
+    },
+    {
+        "title":  "ChatGPT para todos",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-chat-gpt-para-todos.png"
+    },
+    {
+        "title":  "Claude Code",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-claude-code.png"
+    },
+    {
+        "title":  "Claude Dev",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-claude-dev.png"
+    },
+    {
+        "title":  "Claude para todos",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-claude-para-todos.png"
+    },
+    {
+        "title":  "Codex",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-codex.png"
+    },
+    {
+        "title":  {
+                      "es":  "Cómo crear tu propio LLM",
+                      "en":  "How to create your own LLM"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-como-crear-tu-propio-llm.png"
+    },
+    {
+        "title":  "Cursor",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-cursor.png"
+    },
+    {
+        "title":  "Docker",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-docker.png"
+    },
+    {
+        "title":  "Domain-Driven Design (DDD)",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-domain-driven-design-ddd.png"
+    },
+    {
+        "title":  "Entity Framework",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-entity-framework.png"
+    },
+    {
+        "title":  "Fundamentos de Azure DevOps",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-fundamentos-de-azure-devops.png"
+    },
+    {
+        "title":  "GitHub Copilot",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-github-copilot.png"
+    },
+    {
+        "title":  {
+                      "es":  "Introducción a arquitecturas limpias",
+                      "en":  "Introduction to clean architectures"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-introduccion-arquitecturas-limpias.png"
+    },
+    {
+        "title":  {
+                      "es":  "Introducción a microservicios",
+                      "en":  "Introduction to microservices"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-introduccion-a-la-arquitectura-de-microservicios.png"
+    },
+    {
+        "title":  "Kubernetes",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-kubernetes.png"
+    },
+    {
+        "title":  "Laravel",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-laravel-2019.png"
+    },
+    {
+        "title":  "Markdown",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-markdown.png"
+    },
+    {
+        "title":  "MCP",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-mcp.png"
+    },
+    {
+        "title":  "NestJS",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-nest.png"
+    },
+    {
+        "title":  "Next.js desde cero con IA",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-next-js-desde-cero-con-ia-2026.png"
+    },
+    {
+        "title":  "Node.js",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-nodejs.png"
+    },
+    {
+        "title":  "OpenAI",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-openai.png"
+    },
+    {
+        "title":  {
+                      "es":  "Patrones de diseño: Comportamiento",
+                      "en":  "Design Patterns: Behavioral"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-patrones-de-diseno-comportamiento.png"
+    },
+    {
+        "title":  {
+                      "es":  "Patrones de diseño: Creacionales",
+                      "en":  "Design Patterns: Creational"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-patrones-de-diseno-creacionales.png"
+    },
+    {
+        "title":  {
+                      "es":  "Patrones de diseño: Estructurales",
+                      "en":  "Design Patterns: Structural"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-patrones-de-diseno-estructurales.png"
+    },
+    {
+        "title":  "Pipelines CI/CD en Azure DevOps",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-pipelines-cicd-en-azure-devops.png"
+    },
+    {
+        "title":  {
+                      "es":  "Programación reactiva",
+                      "en":  "Reactive programming"
+                  },
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-programacion-reactiva.png"
+    },
+    {
+        "title":  "React desde cero con IA",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-react-desde-cero-con-ia-2026.png"
+    },
+    {
+        "title":  "SDD",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-sdd.png"
+    },
+    {
+        "title":  "Skills y Rules",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-skills-rules.png"
+    },
+    {
+        "title":  "SOLID y arquitectura hexagonal",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-solid-y-arquitectura-hexagonal.png"
+    },
+    {
+        "title":  "TDD",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-tdd.png"
+    },
+    {
+        "title":  "Testing",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-testing.png"
+    },
+    {
+        "title":  "TypeScript",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-typescript.png"
+    },
+    {
+        "title":  "Unit Test",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificad-curso-unit-test.png"
+    },
+    {
+        "title":  "Vibe Coding",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-vibecoding.png"
+    },
+    {
+        "title":  "WordPress",
+        "institution":  "EDteam",
+        "institutionUrl":  "https://ed.team/",
+        "certificateUrl":  "/assets/files/certificados/edteam/certificado-curso-wordpress.png"
+    },
+    {
+        "title":  "AWS Cloud Practitioner",
+        "institution":  "Intelligent Training",
+        "certificateUrl":  "/assets/files/certificados/intelligent-training/aws-cloud-practitioner.pdf"
+    },
+    {
+        "title":  "AZ-900 Microsoft Azure Fundamentals",
+        "institution":  "Intelligent Training",
+        "certificateUrl":  "/assets/files/certificados/intelligent-training/az-900-microsoft-azure-fundamentals.pdf"
+    },
+    {
+        "title":  "DP-900 Microsoft Azure Data Fundamentals",
+        "institution":  "Intelligent Training",
+        "certificateUrl":  "/assets/files/certificados/intelligent-training/dp-900-microsoft-azure-data-fundamentals.pdf"
+    },
+    {
+        "title":  "Flyncer",
+        "institution":  "Intelligent Training",
+        "certificateUrl":  "/assets/files/certificados/intelligent-training/flyncer.pdf"
+    },
+    {
+        "title":  "SC-900 Microsoft Security, Compliance and Identity Fundamentals",
+        "institution":  "Intelligent Training",
+        "certificateUrl":  "/assets/files/certificados/intelligent-training/sc-900-microsoft-security-compliance-and-identity-fundamentals.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Fundamentos esenciales de la programación",
+                      "en":  "Programming Foundations"
+                  },
+        "institution":  "LinkedIn Learning",
+        "institutionUrl":  "https://www.linkedin.com/learning/",
+        "certificateUrl":  "/assets/files/certificados/linkedin/certificadodefinalizacion-fundamentos-esenciales-de-la-programacion.pdf"
+    },
+    {
+        "title":  ".NET \u0026 Angular",
+        "institution":  "MitoCode",
+        "institutionUrl":  "https://mitocode.com/",
+        "certificateUrl":  "/assets/files/certificados/mitocode/net-angular.pdf"
+    },
+    {
+        "title":  "Clean Architecture",
+        "institution":  "MitoCode",
+        "institutionUrl":  "https://mitocode.com/",
+        "certificateUrl":  "/assets/files/certificados/mitocode/clean-architecture.pdf"
+    },
+    {
+        "title":  "Angular",
+        "institution":  "Platzi",
+        "institutionUrl":  "https://platzi.com/",
+        "certificateUrl":  "/assets/files/certificados/platzi/diploma-angular.pdf"
+    },
+    {
+        "title":  "API REST",
+        "institution":  "Platzi",
+        "institutionUrl":  "https://platzi.com/",
+        "certificateUrl":  "/assets/files/certificados/platzi/diploma-api-rest.pdf"
+    },
+    {
+        "title":  "ASP.NET Core",
+        "institution":  "Platzi",
+        "institutionUrl":  "https://platzi.com/",
+        "certificateUrl":  "/assets/files/certificados/platzi/diploma-aspnet-core.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Bases de Datos",
+                      "en":  "Databases"
+                  },
+        "institution":  "Platzi",
+        "institutionUrl":  "https://platzi.com/",
+        "certificateUrl":  "/assets/files/certificados/platzi/diploma-bd.pdf"
+    },
+    {
+        "title":  "C# \u0026 .NET",
+        "institution":  "Platzi",
+        "institutionUrl":  "https://platzi.com/",
+        "certificateUrl":  "/assets/files/certificados/platzi/diploma-c-sharp.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Fundamentos de C#",
+                      "en":  "C# Fundamentals"
+                  },
+        "institution":  "Platzi",
+        "institutionUrl":  "https://platzi.com/",
+        "certificateUrl":  "/assets/files/certificados/platzi/diploma-fundamentos-csharp-2018.pdf"
+    },
+    {
+        "title":  "Git y GitHub",
+        "institution":  "Platzi",
+        "institutionUrl":  "https://platzi.com/",
+        "certificateUrl":  "/assets/files/certificados/platzi/diploma-git-github.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Programación en PHP",
+                      "en":  "PHP Programming"
+                  },
+        "institution":  "Politécnico de Colombia",
+        "institutionUrl":  "https://politecnicodecolombia.edu.co/",
+        "certificateUrl":  "/assets/files/certificados/politecnico-de-colombia/programacion-en-php.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Internet y Estrategias de Diseño de Páginas Web",
+                      "en":  "Internet and Web Design Strategies"
+                  },
+        "institution":  "Politécnico Intercontinental",
+        "institutionUrl":  "https://www.politecnicointercontinental.com/",
+        "certificateUrl":  "/assets/files/certificados/politecnico-intercontinental/intercontinental.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Análisis de Software",
+                      "en":  "Software Analysis"
+                  },
+        "institution":  "Politécnico Internacional",
+        "institutionUrl":  "https://www.politecnicointernacional.edu.co/",
+        "certificateUrl":  "/assets/files/certificados/politecnico-internacional/analisis-software.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Inglés",
+                      "en":  "English"
+                  },
+        "institution":  "Politécnico Internacional",
+        "institutionUrl":  "https://www.politecnicointernacional.edu.co/",
+        "certificateUrl":  "/assets/files/certificados/politecnico-internacional/ingles.pdf"
+    },
+    {
+        "title":  "Marketing",
+        "institution":  "Politécnico Internacional",
+        "institutionUrl":  "https://www.politecnicointernacional.edu.co/",
+        "certificateUrl":  "/assets/files/certificados/politecnico-internacional/marketing.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Seguridad",
+                      "en":  "Security"
+                  },
+        "institution":  "Politécnico Internacional",
+        "institutionUrl":  "https://www.politecnicointernacional.edu.co/",
+        "certificateUrl":  "/assets/files/certificados/politecnico-internacional/seguridad.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Soluciones de Software",
+                      "en":  "Software Solutions"
+                  },
+        "institution":  "Politécnico Internacional",
+        "institutionUrl":  "https://www.politecnicointernacional.edu.co/",
+        "certificateUrl":  "/assets/files/certificados/politecnico-internacional/soluciones-software.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Agentes de IA",
+                      "en":  "AI Agents"
+                  },
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/agentes-ia.pdf"
+    },
+    {
+        "title":  "Angular",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/angular.pdf"
+    },
+    {
+        "title":  "Angular + NestJS",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/angular-plus-nestjs.pdf"
+    },
+    {
+        "title":  "C#",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/csharp.pdf"
+    },
+    {
+        "title":  "Claude",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/claude.pdf"
+    },
+    {
+        "title":  "CSS",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/css.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Desarrollo Web",
+                      "en":  "Web Development"
+                  },
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/web-development.pdf"
+    },
+    {
+        "title":  "HTML",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/html.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "IA generativa",
+                      "en":  "Generative AI"
+                  },
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/ia-generativa.pdf"
+    },
+    {
+        "title":  "Java",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/java.pdf"
+    },
+    {
+        "title":  "JavaScript",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/javascript.pdf"
+    },
+    {
+        "title":  "JavaScript Intermediate",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/javascript-intermediate.pdf"
+    },
+    {
+        "title":  "jQuery",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/jquery.pdf"
+    },
+    {
+        "title":  "LLMs",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/llms.pdf"
+    },
+    {
+        "title":  "PHP",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/php.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Planificación con IA",
+                      "en":  "Planning with AI"
+                  },
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/planificacion-ia.pdf"
+    },
+    {
+        "title":  "Prompt Engineering",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/promp-engineering.pdf"
+    },
+    {
+        "title":  "React + Redux",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/react-plus-redux.pdf"
+    },
+    {
+        "title":  "SEO",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/seo.pdf"
+    },
+    {
+        "title":  "SQL",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/sql.pdf"
+    },
+    {
+        "title":  "Vibe Coding",
+        "institution":  "Sololearn",
+        "institutionUrl":  "https://www.sololearn.com/",
+        "certificateUrl":  "/assets/files/certificados/sololearn/vibe-coding.pdf"
+    },
+    {
+        "title":  "Angular",
+        "institution":  "Udemy",
+        "institutionUrl":  "https://www.udemy.com/",
+        "certificateUrl":  "/assets/files/certificados/udemy/angular.pdf"
+    },
+    {
+        "title":  "API REST",
+        "institution":  "Udemy",
+        "institutionUrl":  "https://www.udemy.com/",
+        "certificateUrl":  "/assets/files/certificados/udemy/api-rest-full.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Arquitectura .NET",
+                      "en":  ".NET Architecture"
+                  },
+        "institution":  "Udemy",
+        "institutionUrl":  "https://www.udemy.com/",
+        "certificateUrl":  "/assets/files/certificados/udemy/arquitectura-net.pdf"
+    },
+    {
+        "title":  "ASP.NET Core",
+        "institution":  "Udemy",
+        "institutionUrl":  "https://www.udemy.com/",
+        "certificateUrl":  "/assets/files/certificados/udemy/asp-net-core.pdf"
+    },
+    {
+        "title":  "ASP.NET Core API REST",
+        "institution":  "Udemy",
+        "institutionUrl":  "https://www.udemy.com/",
+        "certificateUrl":  "/assets/files/certificados/udemy/asp-core-api-rest-full.pdf"
+    },
+    {
+        "title":  {
+                      "es":  "Desarrollo Web",
+                      "en":  "Web Development"
+                  },
+        "institution":  "Udemy",
+        "institutionUrl":  "https://www.udemy.com/",
+        "certificateUrl":  "/assets/files/certificados/udemy/desarrollo-web.pdf"
+    },
+    {
+        "title":  "Entity Framework 6",
+        "institution":  "Udemy",
+        "institutionUrl":  "https://www.udemy.com/",
+        "certificateUrl":  "/assets/files/certificados/udemy/entityframework6.pdf"
+    },
+    {
+        "title":  "JavaScript",
+        "institution":  "Udemy",
+        "institutionUrl":  "https://www.udemy.com/",
+        "certificateUrl":  "/assets/files/certificados/udemy/javascript.pdf"
+    }
 ]
